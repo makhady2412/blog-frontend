@@ -3,7 +3,7 @@ import Auth from './components/Auth';
 import Friends from './components/Friends';
 import ArticleCard from './components/ArticleCard';
 
-const API_URL = 'http://localhost:3000';
+const API_URL = 'https://blog-backend-imw7.onrender.com';
 
 export default function App() {
   const [user, setUser] = useState(null);
